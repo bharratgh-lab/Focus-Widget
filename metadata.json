@@ -1,0 +1,6 @@
+{
+  "name": "Fluent Focus Widget",
+  "description": "A Windows 11 desktop widget featuring a live clock, precision stopwatch with lap splits, and a daily short motivational quote.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
