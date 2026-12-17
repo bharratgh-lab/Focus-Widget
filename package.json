@@ -64,8 +64,13 @@
             "x64"
           ]
         }
-      ],
-      "artifactName": "Fluent-Focus-Widget-${version}-${arch}-${target}.${ext}"
+      ]
+    },
+    "portable": {
+      "artifactName": "Fluent-Focus-Widget-Portable.exe"
+    },
+    "nsis": {
+      "artifactName": "Fluent-Focus-Widget-Setup.exe"
     }
   }
 }
